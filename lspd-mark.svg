@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800">
+  <defs>
+    <linearGradient id="shield" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#13233f"/>
+      <stop offset=".55" stop-color="#0a1528"/>
+      <stop offset="1" stop-color="#060c18"/>
+    </linearGradient>
+    <radialGradient id="core" cx=".5" cy=".38" r=".7">
+      <stop offset="0" stop-color="#1a3159"/>
+      <stop offset="1" stop-color="#081120"/>
+    </radialGradient>
+  </defs>
+
+  <!-- outer shield -->
+  <path d="M400 66 L664 156 V420 C664 576 540 678 400 734 C260 678 136 576 136 420 V156 Z" fill="url(#shield)" stroke="#6f8dba" stroke-width="10" stroke-linejoin="round"/>
+  <path d="M400 96 L636 176 V418 C636 558 526 650 400 700 C274 650 164 558 164 418 V176 Z" fill="none" stroke="#ff2d4a" stroke-opacity=".5" stroke-width="3"/>
+  <path d="M400 112 L620 186 V416 C620 544 520 630 400 676 C280 630 180 544 180 416 V186 Z" fill="none" stroke="#6f8dba" stroke-opacity=".35" stroke-width="1.6"/>
+
+  <!-- seal rings -->
+  <circle cx="400" cy="360" r="238" fill="none" stroke="#6f8dba" stroke-opacity=".45" stroke-width="2.5"/>
+  <circle cx="400" cy="360" r="172" fill="url(#core)" stroke="#6f8dba" stroke-opacity=".7" stroke-width="5"/>
+  <circle cx="400" cy="360" r="160" fill="none" stroke="#ff2d4a" stroke-opacity=".4" stroke-width="1.6"/>
+
+  <!-- arc text -->
+  <defs>
+    <path id="arcTop" d="M175 368 A232 232 0 0 1 625 368"/>
+    <path id="arcBot" d="M170 380 A236 236 0 0 0 630 380"/>
+  </defs>
+  <text font-family="Arial, Helvetica, sans-serif" font-size="25" font-weight="700" letter-spacing="6.5" fill="#8fa9cf">
+    <textPath href="#arcTop" startOffset="50%" text-anchor="middle">LOS SANTOS POLICE DEPARTMENT</textPath>
+  </text>
+  <text font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700" letter-spacing="6" fill="#ff2d4a" fill-opacity=".85">
+    <textPath href="#arcBot" startOffset="50%" text-anchor="middle">TO PROTECT AND TO SERVE</textPath>
+  </text>
+
+  <!-- separators -->
+  <circle cx="170" cy="374" r="5" fill="#6f8dba"/>
+  <circle cx="630" cy="374" r="5" fill="#6f8dba"/>
+
+  <!-- star -->
+  <polygon points="400,220 411,252 445,252 417,272 428,304 400,284 372,304 383,272 355,252 389,252" fill="#e7eefb" fill-opacity=".9"/>
+
+  <!-- letters -->
+  <text x="400" y="410" text-anchor="middle" font-family="Arial Black, Impact, Arial, sans-serif" font-size="98" font-weight="900" letter-spacing="4" fill="#dbe6f7">LSPD</text>
+  <text x="400" y="452" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700" letter-spacing="11" fill="#ff2d4a">POLICE</text>
+
+  <!-- bottom chevrons -->
+  <path d="M330 490 L400 524 L470 490" fill="none" stroke="#6f8dba" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M345 516 L400 543 L455 516" fill="none" stroke="#6f8dba" stroke-opacity=".55" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+</svg>
