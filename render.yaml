@@ -1,0 +1,32 @@
+services:
+  - type: web
+    name: lspd-site
+    runtime: node
+    plan: free
+    buildCommand: ""
+    startCommand: node server.js
+    envVars:
+      - key: HOST
+        value: 0.0.0.0
+      - key: PORT
+        value: "10000"
+      - key: DISCORD_CLIENT_ID
+        sync: false
+      - key: DISCORD_CLIENT_SECRET
+        sync: false
+      - key: DISCORD_BOT_TOKEN
+        sync: false
+      - key: DISCORD_REDIRECT_URI
+        sync: false
+      - key: ADMIN_IDS
+        sync: false
+      - key: DISCORD_GUILD_ID
+        sync: false
+      - key: ADMIN_ROLE_ID
+        sync: false
+      - key: ADMIN_CHANNEL_ID
+        sync: false
+      - key: ACCEPTED_ROLE_ID
+        sync: false
+      - key: PUBLIC_URL
+        sync: false
