@@ -42,7 +42,7 @@
 
   <!-- letters -->
   <text x="400" y="410" text-anchor="middle" font-family="Arial Black, Impact, Arial, sans-serif" font-size="98" font-weight="900" letter-spacing="4" fill="#dbe6f7">LSPD</text>
-  <text x="400" y="452" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700" letter-spacing="11" fill="#ff2d4a">POLICE</text>
+  <text x="400" y="452" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="700" letter-spacing="11" fill="#ff2d4a">POLICE</text>
 
   <!-- bottom chevrons -->
   <path d="M330 490 L400 524 L470 490" fill="none" stroke="#6f8dba" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
