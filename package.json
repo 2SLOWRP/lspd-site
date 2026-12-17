@@ -1,0 +1,13 @@
+{
+  "name": "lspd-site",
+  "version": "1.0.0",
+  "description": "LSPD website and Discord bot backend",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "private": true
+}
